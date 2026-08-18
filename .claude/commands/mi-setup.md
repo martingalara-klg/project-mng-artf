@@ -1,6 +1,6 @@
 ---
 description: Setup personal de un miembro - identidad y rutas locales de los repos de código. Cada miembro lo corre una vez en su máquina.
-argument-hint: "[nombre]"
+argument-hint: [nombre]
 ---
 
 **Rol:** todos. **Fase requerida:** cualquiera posterior a `plantilla`.
