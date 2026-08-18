@@ -49,7 +49,7 @@ Adicional para /tomar-tarea e /implementar (protocolo de frescura):
 | plantilla | solo /init-proyecto | todo lo demás |
 | contexto | /ingestar, /mapear-sistema, /registrar-minuta | generar historias, ejecutar tareas |
 | roles | + /definir-equipo, /mi-setup | generar historias, ejecutar tareas |
-| planificacion | + /generar-historias, /asignar | ejecutar tareas |
+| planificacion | + /generar-historias | ejecutar tareas |
 | ejecucion | todos los comandos | — |
 
 La ingesta (/ingestar, /registrar-minuta) funciona en CUALQUIER fase

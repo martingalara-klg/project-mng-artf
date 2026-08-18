@@ -41,10 +41,9 @@ Template exacto:
 
 El campo **Estado** avanza en un solo sentido: `borrador` → `aprobada` →
 `implementada`. `/revisar-spec` es quien mueve de `borrador` a `aprobada`;
-`/finalizar-tarea` es quien mueve a `implementada`, una vez que el código y
-los tests están mergeados.
+`/implementar` marca la spec como `implementada` al abrir el PR.
 
-### Regla de divergencia (verbatim de la spec de diseño §7)
+### Regla de divergencia (regla de la spec de diseño §7)
 
 Si al implementar el código real no coincide con el SDD base, el dev no
 improvisa: reporta la divergencia, se actualiza el SDD base, y recién
