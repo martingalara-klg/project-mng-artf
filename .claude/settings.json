@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)", "Bash(git log:*)", "Bash(git diff:*)",
+      "Bash(git pull:*)", "Bash(git fetch:*)", "Bash(git add:*)",
+      "Bash(git commit:*)", "Bash(git push:*)", "Bash(git checkout:*)",
+      "Bash(git branch:*)", "Bash(git switch:*)",
+      "Bash(gh issue:*)", "Bash(gh pr:*)", "Bash(gh project:*)",
+      "Bash(gh api:*)", "Bash(gh label:*)", "Bash(gh repo view:*)",
+      "Bash(ls:*)", "Bash(python:*)"
+    ],
+    "ask": [
+      "Bash(git push --force:*)", "Bash(rm:*)", "Bash(gh repo delete:*)"
+    ]
+  }
+}
