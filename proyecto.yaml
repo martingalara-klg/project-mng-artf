@@ -1,0 +1,31 @@
+# ============================================================
+# ESTADO DEL PROYECTO — leído por todos los comandos.
+# Lo escribe /init-proyecto; después lo actualizan los comandos.
+# No editar a mano salvo indicación explícita.
+# ============================================================
+
+proyecto:
+  nombre: ""            # lo completa /init-proyecto
+  cliente: ""
+  tipo_trabajo: ""      # evolutivo | greenfield | mixto
+  descripcion: ""
+
+fase: plantilla          # plantilla | contexto | roles | planificacion | ejecucion
+
+github:
+  org: ""
+  repo_gestion: ""       # nombre del repo clonado de este template
+  project_number: null   # lo completa /init-proyecto al crear el GitHub Project
+
+# Repos de código sobre los que se trabaja (los declara /init-proyecto).
+# Las rutas locales NO van acá: van en equipo/{nombre}.local.yaml de cada miembro.
+repos_codigo: []
+#  - nombre: api-usuarios
+#    url: git@github.com:cliente/api-usuarios.git
+#    rama_base: develop
+#    branching: gitflow   # gitflow | trunk | custom → ver docs/skills/branching.md
+
+# Resumen del equipo (detalle en equipo/{nombre}.yaml).
+equipo: []
+#  - nombre: martin
+#    rol: pm              # pm | dev | qa | tl

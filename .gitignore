@@ -1,0 +1,6 @@
+# Config local por miembro (rutas de repos en cada máquina) — nunca comitear
+equipo/*.local.yaml
+
+# Sistema
+.DS_Store
+Thumbs.db

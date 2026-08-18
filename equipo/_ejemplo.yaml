@@ -1,0 +1,7 @@
+# Plantilla de miembro del equipo — copiar a equipo/{nombre}.yaml (comiteado).
+# Lo genera /definir-equipo; /mi-setup lo completa si falta.
+nombre: martin
+nombre_completo: "Martín Galará"
+rol: pm            # pm | dev | qa | tl
+contacto: "martin@ejemplo.com"
+github: "usuario-github"
